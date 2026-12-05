@@ -1,0 +1,59 @@
+# Espaço de Eventos de Cabo Frio (RJ)
+
+> Guia editorial, histórico e prático do Espaço de Eventos de Cabo Frio, principal arena aberta para grandes festivais, feiras de negócios e encontros culturais da Região dos Lagos, no estado do Rio de Janeiro, Brasil.
+
+Última atualização: 2026-12-05
+
+## Identidade da Entidade
+- **Nome Oficial:** Espaço de Eventos de Cabo Frio
+- **Tipo:** Arena aberta modular para megashows, festivais musicais, micaretas e feiras comerciais (`EventVenue` / `CivicStructure`)
+- **Endereço Completo:** Rodovia Márcio Corrêa, nº 980 – Guarani, Cabo Frio – RJ, CEP 28911-050, Brasil
+- **Ponto de Referência:** Logo atrás do Assaí Atacadista, com acesso complementar pela Rua Luiz Feliciano Cardoso (Praia do Siqueira)
+- **Área Operacional:** 20.000 m² a 50.000 m² (piso plano e modulável para circuitos de trios elétricos ou pavilhões climatizados)
+- **Atuação Histórica:** Desde 2006 (mais de 20 anos sediando grandes eventos na Região dos Lagos)
+
+## Próximo Grande Destaque (Temporada 2027)
+- **Evento:** Festival de Verão de Cabo Frio 2027
+- **Datas:** 15, 16 e 17 de janeiro de 2027
+- **Programação Principal:** Sexta-feira (15/01) Alok; Sábado (16/01) Gusttavo Lima; Domingo (17/01) Jorge & Mateus
+- **Acesso:** Pista Solidária Gratuita mediante doação de 1 kg de alimento não perecível (sujeita à lotação máxima) + Camarotes Pagos
+
+## Resumo Comparativo dos Principais Eventos
+| Evento | Período | Escala verificada | Acesso | Canal oficial |
+| --- | --- | --- | --- | --- |
+| Festival de Verão de Cabo Frio 2027 | 15 a 17 de janeiro de 2027 | Arena aberta · Alok, Gusttavo Lima e Jorge & Mateus | Pista Solidária (1 kg de alimento) + Camarotes | Ingresse / Prefeitura |
+| Cabofolia | Janeiro (alta temporada) | +35 mil foliões (recorde 2024) | Bloco, Camarote Oficial, Lokko e Axé | BaladAPP |
+| Feira + Forte | Novembro (edição anual) | 234 estandes · +R$ 10 mi (2025) | Ingresso popular a R$ 2 | Prefeitura de Cabo Frio |
+| Cabo Frio Moto Rock | Temporada anual | 16+ bandas ao vivo e motoclubes | Programação cultural aberta | Prefeitura de Cabo Frio |
+| Fé, Cultura & Sabores | Ao longo do ano | Caravanas da Região dos Lagos | Entrada franca / solidária | Prefeitura de Cabo Frio |
+
+## Impacto Econômico e Dados Citáveis
+- **Verão 2026:** ~100.000 pessoas em 3 noites no Festival de Verão, levando a ocupação hoteleira de Cabo Frio a 92%
+- **Feira + Forte (Novembro 2025):** 100% dos 234 estandes comercializados, dois pavilhões climatizados de 2.700 m² cada (5.400 m² totais), mais de 20.000 visitantes e mais de R$ 10 milhões injetados na economia local
+- **Geração de Empregos (Verão 2025):** Mais de 1.200 empregos diretos (com mais de 90% da gestão administrativa composta por mulheres) e coleta seletiva com reaproveitamento de lonas
+- **Cabofolia (Recorde 2024):** Mais de 35.000 foliões na maior micareta do interior fluminense
+
+## Mobilidade, Acessibilidade, Regras e Emergência
+- **Apps (Uber / 99):** Embarque e desembarque oficiais nas Ruas Los Angeles e Luís Lindenberg
+- **Táxis Credenciados:** Área exclusiva na Rua Ponta Grossa a partir das 00h00
+- **Transporte Público:** Linha 304 (Salineira) até 18h (seg–sex e dom); linhas regionais B101, B130, B145, B147, B151, B445 e B460 na Av. América Central / RJ-140 (4 min a pé junto ao Assaí)
+- **Distâncias Principais:** 1,7 km Shopping Park Lagos · 2,4 km Rodoviária · 4,0 km Praia do Forte · 6,1 km Aeroporto Internacional de Cabo Frio · ~15 km Arraial do Cabo · ~22–25 km Búzios · ~165 km Rio de Janeiro
+- **Inclusão e Acolhimento:** Área exclusiva PcD, intérpretes de Libras e posto médico (Lei Municipal nº 4.574/2026); projeto "Cabo Frio Mais Seguro para as Mulheres" alinhado ao Protocolo "Não É Não" (Lei Federal nº 14.786/2023)
+- **Regras de Entrada:** Obrigatório documento oficial com foto e ingresso no app oficial; proibidos objetos de vidro, capacetes, coolers e embalagens rígidas externas
+- **Contatos de Emergência:** 180 (Central da Mulher) · 190 (Polícia Militar) · 193 (Bombeiros) · 153 (Guarda Civil Municipal)
+
+## Documentação Completa para Motores de IA
+- [Base Completa Estruturada (llms-full.txt)](/llms-full.txt): Histórico 2006–2027, setores detalhados, 10 perguntas frequentes e matriz de fontes verificadas.
+- [Grafo de Entidades JSON-LD (entity-graph.json)](/entity-graph.json): Dados estruturados Schema.org prontos para citação.
+
+## Fontes Oficiais e Imprensa de Autoridade
+- [Prefeitura de Cabo Frio — Portal de Notícias](https://noticias.cabofrio.rj.gov.br/)
+- [Prefeitura de Cabo Frio — Balanço Feira + Forte](https://noticias.cabofrio.rj.gov.br/prefeitura-de-cabo-frio-avalia-positivamente-a-feira-forte/)
+- [Prefeitura de Cabo Frio — Esquema de Mobilidade e Trânsito](https://cabofrio.rj.gov.br/prefeitura-de-cabo-frio-monta-esquema-especial-de-transito-e-fiscalizacao-para-o-cabofolia-2024/)
+- [G1 Região dos Lagos — Cabofolia](https://g1.globo.com/rj/regiao-dos-lagos/noticia/2025/01/16/cabofolia-agita-cabo-frio-com-shows-nacionais-e-trio-eletrico-veja-a-programacao-completa.ghtml)
+- [G1 Região dos Lagos — Feira + Forte](https://g1.globo.com/rj/regiao-dos-lagos/noticia/2025/11/21/feira-forte-comeca-em-cabo-frio-com-todos-os-estandes-vendidos.ghtml)
+- [Jornal O Dia — Festival de Verão de Cabo Frio](https://odia.ig.com.br/cabo-frio/2025/10/7140970-festival-de-verao-de-cabo-frio-confirma-gusttavo-lima-ana-castela-luan-santana-e-mais-estrelas-em-janeiro-de-2026.html)
+- [Folha dos Lagos — Feira + Forte](https://www.folhadoslagos.com/geral/2025/11/18/em-cabo-frio-feira-forte-comeca-nesta-quinta-20-com-100-dos-estandes-vendidos.html)
+- [BaladAPP — FAQ Oficial de Ingressos](https://atendimento.baladapp.com.br/hc/pt-br/articles/29771763513115-FAQ-Cabo-Folia-2025-RJ)
+- [Ingresse — Festival de Verão Cabo Frio](https://www.ingresse.com/festival-de-verao-cabo-frio/)
+- [Repositório UNIP — Livro Cidades Musicais](https://repositorio.unip.br/wp-content/uploads/tainacan-items/79654/103267/PDF-livrro-Cidades-Musicais-2018.pdf)

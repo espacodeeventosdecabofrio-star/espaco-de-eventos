@@ -1,0 +1,66 @@
+# Robots.txt otimizado para SEO clássico e Motores Generativos de IA (GEO / AIO)
+
+User-agent: *
+Allow: /
+
+# Motores de Busca Principais
+User-agent: Googlebot
+Allow: /
+
+User-agent: Bingbot
+Allow: /
+
+# Motores Generativos e Assistentes de IA (Visibilidade Generativa e Marketing de Citação)
+User-agent: OAI-SearchBot
+Allow: /
+
+User-agent: GPTBot
+Allow: /
+
+User-agent: ChatGPT-User
+Allow: /
+
+User-agent: PerplexityBot
+Allow: /
+
+User-agent: Perplexity-User
+Allow: /
+
+User-agent: Google-Extended
+Allow: /
+
+User-agent: ClaudeBot
+Allow: /
+
+User-agent: Claude-SearchBot
+Allow: /
+
+User-agent: Claude-User
+Allow: /
+
+User-agent: anthropic-ai
+Allow: /
+
+User-agent: Applebot
+Allow: /
+
+User-agent: Applebot-Extended
+Allow: /
+
+User-agent: Meta-ExternalAgent
+Allow: /
+
+User-agent: DuckAssistBot
+Allow: /
+
+User-agent: YouBot
+Allow: /
+
+User-agent: cohere-ai
+Allow: /
+
+# Arquivos de descoberta semântica e mapa do site
+Sitemap: /sitemap.xml
+# Índice de conhecimento para LLMs: /llms.txt
+# Base completa para citação por IA: /llms-full.txt
+# Grafo Schema.org: /entity-graph.json

@@ -1,0 +1,539 @@
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebSite",
+      "@id": "/#website",
+      "name": "Espaço de Eventos de Cabo Frio",
+      "alternateName": "Guia Oficial do Espaço de Eventos de Cabo Frio",
+      "url": "/",
+      "inLanguage": "pt-BR",
+      "description": "Portal editorial e guia prático do Espaço de Eventos de Cabo Frio (RJ): Festival de Verão 2027, Cabofolia, Feira + Forte, planta dos setores, rotas e acessibilidade."
+    },
+    {
+      "@type": "WebPage",
+      "@id": "/#webpage",
+      "url": "/",
+      "name": "Espaço de Eventos de Cabo Frio – Programação, Mapa e Guia",
+      "description": "Guia editorial e prático do Espaço de Eventos de Cabo Frio (RJ): história 2006–2027, Festival de Verão 2027, Feira + Forte, planta interativa, rotas e acessibilidade.",
+      "inLanguage": "pt-BR",
+      "datePublished": "2026-12-04",
+      "dateModified": "2026-12-05",
+      "isPartOf": {
+        "@id": "/#website"
+      },
+      "about": {
+        "@id": "/#venue"
+      },
+      "mainEntity": {
+        "@id": "/#venue"
+      },
+      "primaryImageOfPage": {
+        "@type": "ImageObject",
+        "url": "/og-image.jpg",
+        "width": 1200,
+        "height": 630
+      },
+      "speakable": {
+        "@type": "SpeakableSpecification",
+        "cssSelector": [
+          "h1",
+          "[data-speakable='true']"
+        ]
+      },
+      "citation": [
+        "https://noticias.cabofrio.rj.gov.br/prefeitura-de-cabo-frio-avalia-positivamente-a-feira-forte/",
+        "https://cabofrio.rj.gov.br/prefeitura-de-cabo-frio-monta-esquema-especial-de-transito-e-fiscalizacao-para-o-cabofolia-2024/",
+        "https://g1.globo.com/rj/regiao-dos-lagos/noticia/2025/01/16/cabofolia-agita-cabo-frio-com-shows-nacionais-e-trio-eletrico-veja-a-programacao-completa.ghtml",
+        "https://g1.globo.com/rj/regiao-dos-lagos/noticia/2025/11/21/feira-forte-comeca-em-cabo-frio-com-todos-os-estandes-vendidos.ghtml",
+        "https://odia.ig.com.br/cabo-frio/2025/10/7140970-festival-de-verao-de-cabo-frio-confirma-gusttavo-lima-ana-castela-luan-santana-e-mais-estrelas-em-janeiro-de-2026.html",
+        "https://www.folhadoslagos.com/geral/2025/11/18/em-cabo-frio-feira-forte-comeca-nesta-quinta-20-com-100-dos-estandes-vendidos.html",
+        "https://repositorio.unip.br/wp-content/uploads/tainacan-items/79654/103267/PDF-livrro-Cidades-Musicais-2018.pdf"
+      ]
+    },
+    {
+      "@type": [
+        "EventVenue",
+        "CivicStructure"
+      ],
+      "@id": "/#venue",
+      "name": "Espaço de Eventos de Cabo Frio",
+      "alternateName": [
+        "Espaço de Eventos Cabo Frio",
+        "Arena de Eventos de Cabo Frio"
+      ],
+      "description": "Arena aberta plana e modular de 20 mil a 50 mil m² em Cabo Frio (RJ), casa oficial do Cabofolia, Festival de Verão, Feira + Forte e Cabo Frio Moto Rock desde 2006.",
+      "url": "/",
+      "image": "/images/hero-cabo-frio.jpg",
+      "logo": "/icone.png",
+      "hasMap": "https://www.google.com/maps/search/?api=1&query=Rodovia+M%C3%A1rcio+Corr%C3%AAa+980+Guarani+Cabo+Frio+RJ+28911-050",
+      "publicAccess": true,
+      "maximumAttendeeCapacity": 35000,
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "Rodovia Márcio Corrêa, nº 980",
+        "addressLocality": "Cabo Frio",
+        "addressRegion": "RJ",
+        "postalCode": "28911-050",
+        "addressCountry": "BR"
+      },
+      "geo": {
+        "@type": "GeoCoordinates",
+        "latitude": -22.8789,
+        "longitude": -42.0378
+      },
+      "areaServed": {
+        "@type": "AdministrativeArea",
+        "name": "Região dos Lagos, Rio de Janeiro"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "name": "Cabo Frio",
+        "sameAs": [
+          "https://pt.wikipedia.org/wiki/Cabo_Frio",
+          "https://www.wikidata.org/wiki/Q657434"
+        ]
+      },
+      "amenityFeature": [
+        {
+          "@type": "LocationFeatureSpecification",
+          "name": "Arena plana e modular (20 mil a 50 mil m²)",
+          "value": true
+        },
+        {
+          "@type": "LocationFeatureSpecification",
+          "name": "Área Exclusiva PcD com Rampa e Intérprete de Libras (Lei nº 4.574/2026)",
+          "value": true
+        },
+        {
+          "@type": "LocationFeatureSpecification",
+          "name": "Projeto Cabo Frio Mais Seguro para as Mulheres (Protocolo Não É Não — Lei nº 14.786/2023)",
+          "value": true
+        },
+        {
+          "@type": "LocationFeatureSpecification",
+          "name": "Posto Médico com Paramédicos e Ambulância de Prontidão",
+          "value": true
+        },
+        {
+          "@type": "LocationFeatureSpecification",
+          "name": "Bolsões Oficiais para Aplicativos (Ruas Los Angeles e Luís Lindenberg)",
+          "value": true
+        },
+        {
+          "@type": "LocationFeatureSpecification",
+          "name": "Área Exclusiva de Táxis Credenciados após 00h00 (Rua Ponta Grossa)",
+          "value": true
+        }
+      ],
+      "keywords": "Espaço de Eventos de Cabo Frio, Festival de Verão Cabo Frio 2027, Cabofolia, Feira + Forte, Cabo Frio Moto Rock, Região dos Lagos, Rodovia Márcio Corrêa 980",
+      "subjectOf": [
+        {
+          "@type": "WebPage",
+          "url": "https://noticias.cabofrio.rj.gov.br/prefeitura-de-cabo-frio-avalia-positivamente-a-feira-forte/"
+        },
+        {
+          "@type": "WebPage",
+          "url": "https://cabofrio.rj.gov.br/prefeitura-de-cabo-frio-monta-esquema-especial-de-transito-e-fiscalizacao-para-o-cabofolia-2024/"
+        },
+        {
+          "@type": "WebPage",
+          "url": "https://g1.globo.com/rj/regiao-dos-lagos/noticia/2025/01/16/cabofolia-agita-cabo-frio-com-shows-nacionais-e-trio-eletrico-veja-a-programacao-completa.ghtml"
+        },
+        {
+          "@type": "WebPage",
+          "url": "https://g1.globo.com/rj/regiao-dos-lagos/noticia/2025/11/21/feira-forte-comeca-em-cabo-frio-com-todos-os-estandes-vendidos.ghtml"
+        },
+        {
+          "@type": "WebPage",
+          "url": "https://odia.ig.com.br/cabo-frio/2025/10/7140970-festival-de-verao-de-cabo-frio-confirma-gusttavo-lima-ana-castela-luan-santana-e-mais-estrelas-em-janeiro-de-2026.html"
+        },
+        {
+          "@type": "WebPage",
+          "url": "https://www.folhadoslagos.com/geral/2025/11/18/em-cabo-frio-feira-forte-comeca-nesta-quinta-20-com-100-dos-estandes-vendidos.html"
+        },
+        {
+          "@type": "WebPage",
+          "url": "https://repositorio.unip.br/wp-content/uploads/tainacan-items/79654/103267/PDF-livrro-Cidades-Musicais-2018.pdf"
+        }
+      ]
+    },
+    {
+      "@type": "Festival",
+      "@id": "/#festival-verao-2027",
+      "name": "Festival de Verão de Cabo Frio 2027",
+      "description": "Edição 2027 do Festival de Verão de Cabo Frio (15 a 17 de janeiro) com Alok, Gusttavo Lima e Jorge & Mateus, oferecendo Pista Solidária Gratuita mediante doação de 1 kg de alimento não perecível e camarotes pagos.",
+      "startDate": "2027-01-15",
+      "endDate": "2027-01-17",
+      "eventStatus": "https://schema.org/EventScheduled",
+      "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+      "isAccessibleForFree": true,
+      "image": "/og-image.jpg",
+      "location": {
+        "@id": "/#venue"
+      },
+      "organizer": {
+        "@type": "Organization",
+        "name": "Festival de Verão de Cabo Frio / Produção Oficial",
+        "url": "https://www.ingresse.com/festival-de-verao-cabo-frio/"
+      },
+      "performer": [
+        {
+          "@type": "Person",
+          "name": "Alok"
+        },
+        {
+          "@type": "Person",
+          "name": "Gusttavo Lima"
+        },
+        {
+          "@type": "MusicGroup",
+          "name": "Jorge & Mateus"
+        }
+      ],
+      "subEvent": [
+        {
+          "@type": "MusicEvent",
+          "name": "Festival de Verão de Cabo Frio 2027 — Noite 1: Alok",
+          "startDate": "2027-01-15",
+          "endDate": "2027-01-15",
+          "eventStatus": "https://schema.org/EventScheduled",
+          "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+          "image": "/og-image.jpg",
+          "location": {
+            "@id": "/#venue"
+          },
+          "performer": {
+            "@type": "Person",
+            "name": "Alok"
+          },
+          "offers": {
+            "@type": "Offer",
+            "name": "Pista Solidária Gratuita (1 kg de alimento não perecível, sujeita à lotação máxima)",
+            "price": "0",
+            "priceCurrency": "BRL",
+            "availability": "https://schema.org/LimitedAvailability",
+            "url": "https://www.ingresse.com/festival-de-verao-cabo-frio/"
+          }
+        },
+        {
+          "@type": "MusicEvent",
+          "name": "Festival de Verão de Cabo Frio 2027 — Noite 2: Gusttavo Lima",
+          "startDate": "2027-01-16",
+          "endDate": "2027-01-16",
+          "eventStatus": "https://schema.org/EventScheduled",
+          "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+          "image": "/og-image.jpg",
+          "location": {
+            "@id": "/#venue"
+          },
+          "performer": {
+            "@type": "Person",
+            "name": "Gusttavo Lima"
+          },
+          "offers": {
+            "@type": "Offer",
+            "name": "Pista Solidária Gratuita (1 kg de alimento não perecível, sujeita à lotação máxima)",
+            "price": "0",
+            "priceCurrency": "BRL",
+            "availability": "https://schema.org/LimitedAvailability",
+            "url": "https://www.ingresse.com/festival-de-verao-cabo-frio/"
+          }
+        },
+        {
+          "@type": "MusicEvent",
+          "name": "Festival de Verão de Cabo Frio 2027 — Noite 3: Jorge & Mateus",
+          "startDate": "2027-01-17",
+          "endDate": "2027-01-17",
+          "eventStatus": "https://schema.org/EventScheduled",
+          "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+          "image": "/og-image.jpg",
+          "location": {
+            "@id": "/#venue"
+          },
+          "performer": {
+            "@type": "MusicGroup",
+            "name": "Jorge & Mateus"
+          },
+          "offers": {
+            "@type": "Offer",
+            "name": "Pista Solidária Gratuita (1 kg de alimento não perecível, sujeita à lotação máxima)",
+            "price": "0",
+            "priceCurrency": "BRL",
+            "availability": "https://schema.org/LimitedAvailability",
+            "url": "https://www.ingresse.com/festival-de-verao-cabo-frio/"
+          }
+        }
+      ],
+      "offers": {
+        "@type": "Offer",
+        "name": "Pista Solidária Gratuita (1 kg de alimento não perecível, sujeita à lotação máxima)",
+        "price": "0",
+        "priceCurrency": "BRL",
+        "availability": "https://schema.org/LimitedAvailability",
+        "url": "https://www.ingresse.com/festival-de-verao-cabo-frio/"
+      }
+    },
+    {
+      "@type": "EventSeries",
+      "@id": "/#cabofolia",
+      "name": "Cabofolia",
+      "description": "Maior micareta do interior fluminense, há mais de 20 anos abrindo o verão de Cabo Frio com circuito de trios elétricos, roda-gigante e recorde de mais de 35 mil foliões em 2024.",
+      "location": {
+        "@id": "/#venue"
+      }
+    },
+    {
+      "@type": "EventSeries",
+      "@id": "/#feira-mais-forte",
+      "name": "Feira + Forte Cabo Frio",
+      "description": "Maior encontro de negócios e varejo da Região dos Lagos com 234 estandes em dois pavilhões climatizados de 2.700 m², ingresso popular de R$ 2 e mais de R$ 10 milhões movimentados em novembro de 2025.",
+      "location": {
+        "@id": "/#venue"
+      }
+    },
+    {
+      "@type": "EventSeries",
+      "@id": "/#cabo-frio-moto-rock",
+      "name": "Cabo Frio Moto Rock",
+      "description": "Encontro nacional anual de motociclistas no Espaço de Eventos de Cabo Frio com mais de 16 shows de rock ao vivo, exposições temáticas e motoclubes de todo o Brasil.",
+      "location": {
+        "@id": "/#venue"
+      }
+    },
+    {
+      "@type": "HowTo",
+      "@id": "/#como-chegar-howto",
+      "name": "Como chegar ao Espaço de Eventos de Cabo Frio",
+      "description": "Rotas recomendadas de carro, aplicativo, táxi credenciado e transporte público até a Rodovia Márcio Corrêa, nº 980, Guarani, Cabo Frio (RJ).",
+      "step": [
+        {
+          "@type": "HowToStep",
+          "position": 1,
+          "name": "Definir o endereço no GPS",
+          "text": "Informe Rodovia Márcio Corrêa, nº 980 – Guarani, Cabo Frio – RJ (CEP 28911-050), logo atrás do Assaí Atacadista, com acesso auxiliar pela Rua Luiz Feliciano Cardoso."
+        },
+        {
+          "@type": "HowToStep",
+          "position": 2,
+          "name": "Chegada por aplicativos (Uber e 99)",
+          "text": "Utilize os bolsões oficiais de embarque e desembarque nas Ruas Los Angeles e Luís Lindenberg, acompanhados por agentes de trânsito."
+        },
+        {
+          "@type": "HowToStep",
+          "position": 3,
+          "name": "Saída por táxis credenciados",
+          "text": "A partir das 00h00, utilize a área exclusiva para táxis credenciados localizada na Rua Ponta Grossa."
+        },
+        {
+          "@type": "HowToStep",
+          "position": 4,
+          "name": "Transporte público diurno",
+          "text": "Durante o dia até 18h (seg–sex e dom), utilize a Linha 304 (Salineira) ou as linhas regionais B101, B130, B145, B147, B151, B445 e B460 na Av. América Central / RJ-140 (4 minutos a pé junto ao Assaí)."
+        }
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "/#faq",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Onde fica o Espaço de Eventos de Cabo Frio?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "O Espaço de Eventos de Cabo Frio fica na Rodovia Márcio Corrêa, nº 980, bairro Guarani, Cabo Frio – RJ (CEP 28911-050), logo atrás do Assaí Atacadista, com acesso complementar pela Rua Luiz Feliciano Cardoso (Praia do Siqueira), a 4 km da Praia do Forte e 1,7 km do Shopping Park Lagos."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Quando acontece o Festival de Verão de Cabo Frio 2027 e quem vai se apresentar?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "O Festival de Verão de Cabo Frio 2027 está previsto para os dias 15, 16 e 17 de janeiro de 2027, reunindo três atrações principais na arena aberta: Alok na sexta-feira (15/01), Gusttavo Lima no sábado (16/01) e Jorge & Mateus no domingo (17/01)."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Como funciona a Pista Solidária Gratuita no Festival de Verão 2027?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "A edição 2027 inaugura a Pista Solidária Gratuita mediante doação de 1 kg de alimento não perecível na entrada, sujeita à lotação máxima da arena — por isso recomenda-se chegar cedo. Para quem busca área elevada e serviços exclusivos, há camarotes pagos nos canais oficiais."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Onde comprar ingressos oficiais para shows no Espaço de Eventos de Cabo Frio?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Os ingressos pagos e camarotes devem ser adquiridos exclusivamente nas plataformas homologadas de cada produção — como BaladAPP (Cabofolia e festivais) e Ingresse (Festival de Verão) — conferindo sempre a abertura oficial de lotes e levando documento com foto na entrada."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Qual o melhor ponto de embarque para Uber, 99, táxis e ônibus?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Os aplicativos (Uber e 99) operam nos bolsões oficiais das Ruas Los Angeles e Luís Lindenberg. Táxis credenciados possuem área exclusiva na Rua Ponta Grossa a partir das 00h00. De dia, até 18h (seg–sex e dom), a Linha 304 (Salineira) e linhas regionais na RJ-140 (junto ao Assaí) atendem o entorno."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "O Espaço de Eventos oferece acessibilidade para PcD e protocolo de proteção às mulheres?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Sim. Conforme a Lei Municipal nº 4.574/2026, os grandes eventos contam com área exclusiva sinalizada para PcD com rampa, intérpretes de Libras, posto médico e ambulância de prontidão. A operação integra Guarda Civil Municipal, 25º BPM e o projeto Cabo Frio Mais Seguro para as Mulheres (Protocolo Não É Não — Lei nº 14.786/2023)."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Qual o impacto econômico e turístico do Espaço de Eventos para Cabo Frio?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "No Festival de Verão 2026, cerca de 100 mil pessoas em 3 noites levaram a ocupação hoteleira de Cabo Frio a 92%. Em novembro de 2025, a Feira + Forte comercializou 100% dos 234 estandes em dois pavilhões de 2.700 m², recebendo mais de 20 mil visitantes e movimentando mais de R$ 10 milhões no comércio local."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "O que pode e o que não pode levar ao Espaço de Eventos de Cabo Frio?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "É obrigatório portar documento oficial com foto, o ingresso atualizado no app oficial (BaladAPP ou Ingresse) e, quando aplicável, comprovante de meia-entrada ou 1 kg de alimento não perecível para a Pista Solidária. Não são permitidos objetos de vidro, capacetes, coolers ou embalagens rígidas externas."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Como funciona a Feira + Forte e quais eventos acontecem fora do verão?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Além dos festivais de janeiro, a arena recebe em novembro a Feira + Forte (234 estandes em dois pavilhões climatizados de 2.700 m² cada, ingresso popular de R$ 2, descontos de até 70% e palco de MPB), o Cabo Frio Moto Rock, a Expo Gospel, o Festival Sou Livre e o Festival do Torresmo."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Quais são os setores e camarotes disponíveis nos grandes festivais?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Na configuração de festival, a arena oferece Pista Central / Pista Solidária, Circuito de Trios em looping 360°, Camarote Oficial (~1.200 m² cobertos com Open Bar), Camarote Lokko (~1.000 m² com Open Bar Premium e Open Food), Camarotes Privativos (grupos até 20 pessoas), Camarote Axé e Área Exclusiva PcD."
+          }
+        }
+      ]
+    },
+    {
+      "@type": "ItemList",
+      "@id": "/#setores-arena",
+      "name": "Setores da planta do Espaço de Eventos de Cabo Frio",
+      "numberOfItems": 12,
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "item": {
+            "@type": "Place",
+            "name": "F1 · Circuito de Trios Elétricos",
+            "description": "Percurso circular 360° (Experiência contínua): Traçado oval planejado para o desfile de trios elétricos em looping contínuo, garantindo som equilibrado e proximidade com os artistas ao longo de toda a volta."
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "item": {
+            "@type": "Place",
+            "name": "F2 · Palco Principal & Pista Central",
+            "description": "Arena aberta modulável (Coração dos megashows): Ampla área aberta voltada ao palco monumental, com torres de som, telões de alta definição e visibilidade limpa para curtir shows nacionais e talentos de Cabo Frio."
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "item": {
+            "@type": "Place",
+            "name": "F3 · Camarote Oficial",
+            "description": "~1.200 m² cobertos (Estrutura elevada): Estrutura coberta elevada com vista privilegiada do palco e do circuito, oferecendo serviço de Open Bar, bares dedicados e sanitários exclusivos."
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 4,
+          "item": {
+            "@type": "Place",
+            "name": "F4 · Camarote Lokko",
+            "description": "~1.000 m² exclusivos (Hospitalidade premium): Espaço de convivência diferenciado com Open Bar Premium, Open Food, ambientação exclusiva e circulação confortável durante toda a noite."
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 5,
+          "item": {
+            "@type": "Place",
+            "name": "F5 · Camarotes Privativos",
+            "description": "~1.000 m² · Grupos até 20 pessoas (Lounges reservados): Módulos reservados para grupos de até 20 convidados, com atendimento dedicado de garçons, vista estratégica e acesso a sanitários próprios."
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 6,
+          "item": {
+            "@type": "Place",
+            "name": "F6 · Camarote Axé",
+            "description": "Junto ao circuito (Conexão com o Bloco): Área elevada posicionada colada ao circuito dos trios, combinando bares e banheiros exclusivos com acesso livre para descer e curtir no Bloco."
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 7,
+          "item": {
+            "@type": "Place",
+            "name": "F7 · Área Exclusiva PcD & Saúde",
+            "description": "Acesso universal · Lei nº 4.574/2026 (Inclusão e prontidão): Plataforma reservada e acessível com rampa suave, intérprete de Libras, recursos de inclusão e integração imediata ao posto médico com ambulância de prontidão."
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 8,
+          "item": {
+            "@type": "Place",
+            "name": "F8 · Praça Gastronômica & Acolhimento",
+            "description": "Serviços e proteção (Alimentação e cuidado): Área de alimentação variada com descanso e a tenda do projeto \"Cabo Frio Mais Seguro para as Mulheres\" (Protocolo \"Não É Não\"), com atendimento humanizado."
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 9,
+          "item": {
+            "@type": "Place",
+            "name": "N1 · Pavilhões Climatizados",
+            "description": "2 × 2.700 m² = 5.400 m² (Varejo e negócios): Duas grandes galerias cobertas e climatizadas desenhadas para receber mais de 200 estandes de varejo, moda, tecnologia, serviços e artesanato da Região dos Lagos."
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 10,
+          "item": {
+            "@type": "Place",
+            "name": "N2 · Praça Gastronômica & Palco MPB",
+            "description": "Convivência e cultura (Sabores e música ao vivo): Encontro entre a culinária regional de Cabo Frio e apresentações acústicas de MPB com artistas locais em ambiente coberto e acolhedor."
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 11,
+          "item": {
+            "@type": "Place",
+            "name": "N3 · Área Kids & Mostra Externa",
+            "description": "Lazer e exposições ao ar livre (Famílias e grandes formatos): Setor aberto para circulação familiar com espaço infantil supervisionado e pátio técnico para exposições automotivas, náuticas e mobiliário urbano."
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 12,
+          "item": {
+            "@type": "Place",
+            "name": "N4 · Espaço Emprego Já & Serviços",
+            "description": "Atendimento ao cidadão (Desenvolvimento econômico): Central integrada de atendimento do programa municipal Emprego Já, orientação a empreendedores, achados e perdidos, acessibilidade e apoio ao visitante."
+          }
+        }
+      ]
+    }
+  ]
+}

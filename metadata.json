@@ -1,0 +1,6 @@
+{
+  "name": "Espaço de Eventos de Cabo Frio",
+  "description": "Guia editorial e prático do Espaço de Eventos de Cabo Frio (RJ): história de duas décadas, grandes festivais e feiras, planta interativa dos setores, mobilidade e roteiro pela Região dos Lagos.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

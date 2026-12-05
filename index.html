@@ -1,0 +1,91 @@
+<!doctype html>
+<html lang="pt-BR" class="scroll-smooth">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#0A4D8C" />
+
+    <!-- Ícones quadrados e Manifesto PWA -->
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <link rel="icon" type="image/png" sizes="48x48" href="/favicon-48.png" />
+    <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png" />
+    <link rel="manifest" href="/manifest.webmanifest" />
+
+    <!-- Preload do ativo LCP principal -->
+    <link rel="preload" as="image" type="image/webp" href="/images/hero-cabo-frio.webp" fetchpriority="high" />
+
+    <!-- SEO Primário (30–60 caracteres no título e 120–160 caracteres na descrição) -->
+    <title>Espaço de Eventos de Cabo Frio – Programação, Mapa e Guia</title>
+    <meta
+      name="description"
+      content="Confira a programação 2027, planta dos setores, rotas e guia oficial do Espaço de Eventos de Cabo Frio (RJ), palco do Festival de Verão e Feira + Forte."
+    />
+    <meta
+      name="robots"
+      content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1"
+    />
+    <meta name="author" content="Espaço de Eventos de Cabo Frio" />
+
+    <!-- Sinalização Geográfica Local (Local SEO & GEO) -->
+    <meta name="geo.region" content="BR-RJ" />
+    <meta name="geo.placename" content="Cabo Frio, Rio de Janeiro" />
+    <meta name="geo.position" content="-22.8789;-42.0378" />
+    <meta name="ICBM" content="-22.8789, -42.0378" />
+
+    <!-- Descoberta Direta para Motores Generativos e Assistentes de IA (AIO / GEO) -->
+    <link rel="alternate" type="text/markdown" title="Resumo para Motores de IA (llms.txt)" href="/llms.txt" />
+    <link rel="alternate" type="text/markdown" title="Base completa para Motores de IA (llms-full.txt)" href="/llms-full.txt" />
+    <link rel="alternate" type="application/ld+json" title="Grafo de Entidades Schema.org" href="/entity-graph.json" />
+
+    <!-- OpenGraph Social Share Card -->
+    <meta property="og:type" content="website" />
+    <meta property="og:locale" content="pt_BR" />
+    <meta property="og:site_name" content="Espaço de Eventos de Cabo Frio" />
+    <meta property="og:title" content="Espaço de Eventos de Cabo Frio – Programação, Mapa e Guia" />
+    <meta
+      property="og:description"
+      content="Confira a programação 2027, planta dos setores, rotas e guia oficial do Espaço de Eventos de Cabo Frio (RJ), palco do Festival de Verão e Feira + Forte."
+    />
+    <meta property="og:image" content="/og-image.jpg" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta property="og:image:type" content="image/jpeg" />
+    <meta
+      property="og:image:alt"
+      content="Praia do Forte em Cabo Frio com a identidade oficial do Espaço de Eventos de Cabo Frio"
+    />
+    <meta property="article:modified_time" content="2026-12-05T00:00:00-03:00" />
+
+    <!-- Twitter / X Social Card -->
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="Espaço de Eventos de Cabo Frio – Programação, Mapa e Guia" />
+    <meta
+      name="twitter:description"
+      content="Programação do Festival de Verão 2027, planta interativa dos setores, mobilidade e história do Espaço de Eventos de Cabo Frio (RJ)."
+    />
+    <meta name="twitter:image" content="/og-image.jpg" />
+
+    <!-- Tipografia Editorial -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Plus+Jakarta+Sans:wght@500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+
+    <!-- Grafo de Conhecimento Estruturado Schema.org (JSON-LD sincronizado no build) -->
+    <!--app-jsonld-start-->
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "EventVenue",
+        "name": "Espaço de Eventos de Cabo Frio"
+      }
+    </script>
+    <!--app-jsonld-end-->
+  </head>
+  <body class="bg-white text-[#0F172A] antialiased selection:bg-[#0A4D8C]/15 selection:text-[#0A4D8C]">
+    <div id="root"><!--app-html--></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>
